@@ -1,0 +1,31 @@
+# Data & outputs (never commit personal health data)
+data/
+output/
+*.hae
+*.json
+!package.json
+!.vscode/*.json
+
+# Generated Markdown intake logs
+apple_metrics.md
+workouts.md
+*_warnings.md
+
+# Dedupe ledger
+.processed_workouts.json
+
+# Secrets / config
+.env
+*.pem
+*.key
+*.crt
+credentials*.json
+
+# Compiled artifacts
+haecat
+*.o
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
